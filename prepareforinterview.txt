@@ -1,0 +1,127 @@
+##############Self-Optimizing Order Matching Engine (C++)
+(((((((((((((((((FUNCTIONALITY)))))))))))))))))
+A mini stock exchange core that:
+
+-Accepts BUY / SELL orders
+-Maintains an order book
+-Matches orders
+-Measures performance
+-Automatically switches strategy when load increases
+
+“I implemented a self-optimizing order matching engine that dynamically changes matching strategies based on runtime performance metrics.”
+
+(----------❓ What is an Order Matching Engine?
+
+It is the core of a stock exchange.
+Buyers say: “I want to buy at ₹100”
+Sellers say: “I want to sell at ₹95”
+Engine decides who trades with whom, when, and at what price
+Every exchange (NSE, NASDAQ) has this at the heart.
+-------------)
+
+(----------------🧠 How the Engine Thinks (Interview View)
+
+Orders arrive
+They go into an Order Book
+Best BUY meets best SELL
+Trade happens if prices match
+Remaining quantity stays in book
+
+-------------------)
+
+(----------------🔑 Core Rule (Price–Time Priority)
+BUY orders
+Higher price = higher priority
+Same price → earlier time first
+
+SELL orders
+Lower price = higher priority
+Same price → earlier time first
+-------------------)
+
+(----------------🧩 What is an Order?
+
+An order is just data.
+Order contains:
+
+id
+price
+quantity
+side (BUY / SELL)
+timestamp
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
+
+(----------------
+-------------------)
